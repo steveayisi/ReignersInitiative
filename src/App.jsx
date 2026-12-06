@@ -12,7 +12,7 @@ const mediaItems = [
   { type: "image", src: photo2, alt: "Children learning together in a classroom" },
   { type: "image", src: photo4, alt: "Community supplies prepared for distribution" },
   { type: "image", src: photo5, alt: "Volunteers and families at a community event" },
-  { type: "video", src: video3, alt: "A video from a Reigner Initiative community event" },
+  { type: "video", src: video3, alt: "A video from a Reigners Initiative community event" },
 ];
 
 const focusAreas = [
@@ -131,10 +131,10 @@ function App() {
 
       <header className="header">
         <div className="container header-inner">
-          <a className="brand" href="#home" aria-label="Reigner's Initiative home">
+          <a className="brand" href="#home" aria-label="Reigners Initiative home">
             <img src={logo} alt="" className="logo-img" />
             <span className="brand-name">
-              Reigner&apos;s Initiative
+              Reigners Initiative
               <span>For the Needy</span>
             </span>
           </a>
@@ -171,11 +171,12 @@ function App() {
         <section className="hero" id="home">
           <div className="container hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow"><span /> Reigner&apos;s Initiative for the Needy</p>
+              <p className="eyebrow"><span /> Reigners Initiative for the Needy · Ghana</p>
               <h1>Care is where <em>change</em> begins.</h1>
               <p className="hero-lede">
-                We bring people together to support children, families and
-                communities—with compassion, dignity and practical care.
+                Across Ghana&apos;s Eastern Region and Greater Accra, we bring
+                people together to support children, families and communities
+                with compassion, dignity and practical care.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#involved">
@@ -194,7 +195,7 @@ function App() {
             <div className="hero-visual">
               <img
                 src={photo1}
-                alt="Community members gathered during a Reigner Initiative outreach"
+                alt="Community members gathered during a Reigners Initiative outreach"
                 className="hero-image"
               />
               <div className="hero-caption">
@@ -220,9 +221,9 @@ function App() {
             </div>
             <div className="intro-copy">
               <p>
-                Reigner&apos;s Initiative for the Needy brings people together
-                to support children, families and communities with care and
-                dignity.
+                Reigners Initiative for the Needy brings people together to
+                support children, families and communities across Ghana&apos;s
+                Eastern Region and Greater Accra, with care and dignity.
               </p>
               <p>
                 Our purpose is to encourage learning, respond to practical
@@ -328,7 +329,7 @@ function App() {
               </p>
               <a
                 className="button button-light"
-                href="mailto:info@reignerinitiative.org?subject=Supporting%20Reigner%20Initiative"
+                href="mailto:info@reignerinitiative.org?subject=Supporting%20Reigners%20Initiative"
               >
                 Ask us how to give <span aria-hidden="true">↗</span>
               </a>
@@ -488,10 +489,10 @@ function App() {
       <footer className="footer">
         <div className="container footer-main">
           <div className="footer-brand">
-            <a className="brand" href="#home" aria-label="Reigner's Initiative home">
+            <a className="brand" href="#home" aria-label="Reigners Initiative home">
               <img src={logo} alt="" className="logo-img" />
               <span className="brand-name">
-                Reigner&apos;s Initiative
+                Reigners Initiative
                 <span>For the Needy</span>
               </span>
             </a>
@@ -515,7 +516,7 @@ function App() {
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} Reigner&apos;s Initiative for the Needy</span>
+          <span>© {new Date().getFullYear()} Reigners Initiative for the Needy</span>
           <a href="#home">Back to top ↑</a>
         </div>
       </footer>

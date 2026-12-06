@@ -1,4 +1,4 @@
-# Reigner Initiative Website
+# Reigners Initiative Website
 
 NGO website built with React + Vite.
 
